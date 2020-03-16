@@ -44,4 +44,9 @@ Elderly assistance (need contributors)
 
 1. ELD1:
 
-UI screens (More to come)
+UI screens 
+Mockup started with settings screen https://pr.to/DOQXNH/
+(Feedback received on slider not representing the value)
+
+Sample screen with couple of controls created using MIT App Inventor
+ai2.appinventor.mit.edu/?galleryId=4591007974424576
